@@ -1,0 +1,8 @@
+name,link,Status,Generation_time,error
+w3schools,https://www.w3schools.com/,success,0.0212,
+geeksforgeeks,https://www.geeksforgeeks.org/,success,0.0094,
+wikipedia,https://www.wikipedia.org/,success,0.0073,
+sudoku,https://sudoku.com/,success,0.0072,
+chatgpt,https://chatgpt.com/,success,0.0071,
+gemini,https://gemini.google.com/app,success,0.0096,
+google,https://www.google.com/?zx=1765097194932&no_sw_cr=1,success,0.0615,
